@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Van Veen, Barachant & Andreev 2012 — Building Brain Invaders: EEG data of an experimental validation (BI2012)",
-  "description": "EEG recordings from 25 healthy participants playing Brain Invaders, a visual P300 brain-computer interface inspired by the video game Space Invaders. Data were collected with 16 electrodes at GIPSA-lab, Grenoble, France in 2012, using a training-test design with Target and NonTarget flashes. This version is a BIDS-formatted derivative of the original Zenodo deposit, produced with MOABB.",
-  "methods_description": "EEG was recorded from 16 wet Ag/AgCl electrodes (10-20 positions) with a NeXus-32 amplifier at 128 Hz, using OpenVibe and a hardware common average reference. A training session had 8 Targets with 8 repetitions each, giving 128 Target and 640 non-Target flashes. An online session had three levels with different distractor configurations. The interface showed 36 aliens flashing in 12 groups of 6.",
+  "description": "EEG recordings from 25 healthy volunteers playing Brain Invaders, a visual P300 brain-computer interface inspired by the video game Space Invaders. Data were recorded with 16 electrodes at GIPSA-lab, Grenoble, in 2012, using a training-test mode of operation with both longitudinal and transversal designs. This BIDS version was derived from the original Zenodo deposit using MOABB.",
+  "methods_description": "Sixteen wet Ag/AgCl EEG channels were recorded with a NeXus-32 amplifier (MindMedia/TMSi) at 128 Hz and OpenVibe software. The reference was a hardware common average and the ground was Fz. Participants viewed 36 aliens flashing in 12 groups of 6. Each repetition had 12 flashes (2 Target, 10 non-Target). A training session had 8 targets with 8 repetitions each, followed by an online session with three levels of distractor configuration.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,15 +16,22 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "P300"
     },
     {
-      "term": "Brain-Computer Interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Brain Invaders"
@@ -69,7 +76,7 @@
     "eeg"
   ],
   "sizes": [
-    "310 MB (72 files)"
+    "526 MB (171 files)"
   ],
   "formats": [
     ".eeg",
@@ -82,5 +89,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "fec2f9659b5f9396af6d1b03a879b6412e362df7d4edf51d02b25ffa4986ee58"
+  "source_hash": "650d6fe872bee44637481b0655239000c66ac8098b0114e92e62a41a951a0266"
 }
