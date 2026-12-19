@@ -153,3 +153,7 @@ https://github.com/NeuroTechX/moabb
 ## Version 1.1.0 (2026-12-19)
 
 Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Adds missing BIDS exports for subjects 1 and 2 from existing sourcedata and stores all 25 subjects losslessly as IEEE-754 float32 BrainVision without 1-second EDF/BDF record padding. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.5 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.5/`.
+
+## Version 1.2.0 (2026-12-19)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`ffc83b78`): Restores the acq-online run-1 recordings alongside acq-training run-0 for all 25 subjects in IEEE-754 float32 BrainVision format and tracks all binary recording files via git-annex on nemar-s3 instead of git blobs (fixing v1.1.0). Channel Fz (previously marked bad in v1.0.5) is excluded by the loader. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.1.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.1.0/`.
